@@ -1,0 +1,27 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+.vscode/
+# Variables de entorno (Seguridad)
+.env
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribución y compilación (PyInstaller)
+build/
+dist/
+*.spec
+*.exe
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Reportes generados (opcional)
+*.txt
+!README.md
